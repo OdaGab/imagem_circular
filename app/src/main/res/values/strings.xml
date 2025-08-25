@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">imagem circular</string>
+    <string name="txt_nome">Odair Gabriel</string>
+    <string name="txt_desc">
+       <b>Nome Completo:</b>  Odair Gabriel da Silva \n\n
+
+<b><font color="#FF03DAC5"> Descrição:\n</font></b>\n
+
+Odair Gabriel é um desenvolvedor Android sênior com uma paixão inigualável pela criação de
+        experiências digitais inovadoras. Com mais de uma década de experiência no
+        desenvolvimento de aplicativos móveis, ela traz consigo um profundo entendimento do
+        ecossistema Android e uma dedicação incansável à excelência técnica.\n\n
+
+<b><font color="#FF03DAC5">Habilidades\n</font></b>
+<b><font color="#FF03DAC5">Desenvolvimento Android:\n</font></b>
+
+        Especialista em Kotlin, Odair possui uma profunda compreensão
+        do desenvolvimento Android nativo, entregando aplicativos robustos e eficientes. \n\n
+
+<b><font color="#FF03DAC5">Arquitetura de Software: \n\n</font></b>
+        Experiente na implementação de arquiteturas modernas como MVVM,
+        Clean Architecture e Jetpack Compose, garantindo código modular e de fácil manutenção.\n\n
+
+<b><font color="#FF03DAC5">Testes Automatizados:\n\n</font></b>
+
+        Firme defensor da qualidade do software, Odair implementa testes
+        automatizados de unidade e UI para garantir a estabilidade e a confiabilidade de cada
+        aplicativo.\n\n
+
+        <b><font color="#FF03DAC5">Mentoria e Liderança Técnica: \n </font></b>\n
+
+        Além de suas habilidades técnicas, Odair destaca-se como mentor,
+        compartilhando conhecimento e orientando equipes para alcançarem seu melhor desempenho.
+\n
+        \n <b><font color="#FF03DAC5">Atualmente: </font></b> \n\n
+        Dedica-se a docência de uma prestigiosa Faculdade no Centro de São Paulo.
+\n\n
+    </string>
+    <string name="projetos">Projetos</string>
+    <string name="contatos">Contatos</string>
+    <string name="projetos2">Projetos</string>
+    <string name="telefone">11 91414-1721</string>
+    <string name="email">odavita32@gmail.com</string>
+
+</resources>
